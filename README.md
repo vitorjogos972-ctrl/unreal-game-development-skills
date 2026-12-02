@@ -1,5 +1,8 @@
 # Unreal Game Development Skills
 
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE) [![Release](https://img.shields.io/badge/release-v0.1.0%20pre--release-orange)](https://github.com/vitorjogos972-ctrl/unreal-game-development-skills/releases/tag/v0.1.0)
+
+
 Reusable AI-agent instructions for technical art, Blender → Unreal Engine asset pipelines, procedural environments, game-ready characters, modular equipment and cloth.
 
 ## Skills
@@ -13,7 +16,7 @@ These skills distill lessons from a game development pilot into project-independ
 
 ## Installation
 
-After the repository is published, use a compatible Agent Skills installer (Node.js/npm required for the following command):
+Use a compatible Agent Skills installer (Node.js/npm required for the following command):
 
 ```sh
 npx skills add vitorjogos972-ctrl/unreal-game-development-skills
@@ -27,7 +30,7 @@ npx skills add vitorjogos972-ctrl/unreal-game-development-skills --skill unreal-
 
 Review the source and installer prompts before installation. Alternatively, copy either complete skill folder into the project skills directory supported by your agent (for Claude Code, `.claude/skills/`). Keep the `references` folder alongside `SKILL.md`.
 
-The package follows the [Agent Skills specification](https://agentskills.io/specification). Installer discovery, Claude Code/Codex activation and engine execution have not been tested for this public edition.
+The package follows the [Agent Skills specification](https://agentskills.io/specification). Both skills were recognized and installed locally on Windows using Skills CLI v1.9.1, as reported by the maintainer. Activation and practical execution in Claude Code, Codex, Blender and Unreal Engine remain unvalidated for this public edition.
 
 ## Example prompts
 

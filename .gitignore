@@ -15,3 +15,9 @@ Saved/
 Intermediate/
 DerivedDataCache/
 Binaries/
+
+# Local distribution and temporary files
+dist/
+validation/
+*.zip
+*.tmp

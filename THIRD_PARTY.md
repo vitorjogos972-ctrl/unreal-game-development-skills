@@ -2,14 +2,14 @@
 
 No external skill directories, binaries, assets or private scripts are distributed in this package.
 
-The original local project's dependency record identified the following optional external skill collections. Commit and license information below is transcribed from that supplied record, not independently verified against upstream.
+The original local project's dependency record identified the following optional external skill collections. The two license files at the recorded revisions were independently checked on 2026-12-02 and match the notices below. The supplied record does not establish a complete chain of authorship or whether all text is derived; that remains subject to maintainer review.
 
 | Project | Recorded revision | Recorded license |
 |---|---|---|
 | [EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills) | `ab601e27a247` | MIT |
 | [majidmanzarpour/blender-game-skills](https://github.com/majidmanzarpour/blender-game-skills) | `f0ef29385a03` | MIT |
 
-The former was used for core, clothing, sculpting, retopology/UV, character rigging, hair grooming, PBR, texturing, baking, simulation, QA, optimization and export guidance. The latter supplied image-to-3D guidance. Neither is bundled.
+The supplied dependency record associates the former with core, clothing, sculpting, retopology/UV, character rigging, hair grooming, PBR, texturing, baking, simulation, QA, optimization and export guidance, and the latter with image-to-3D guidance. Neither is bundled. These associations do not establish authorship or derivation of the published text.
 
 Other references mentioned in the original skills:
 - [arjun988/blender-skills](https://github.com/arjun988/blender-skills): Blender production and reference-matching workflows.

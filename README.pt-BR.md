@@ -1,5 +1,8 @@
 # Unreal Game Development Skills
 
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE) [![Release](https://img.shields.io/badge/release-v0.1.0%20pre--release-orange)](https://github.com/vitorjogos972-ctrl/unreal-game-development-skills/releases/tag/v0.1.0)
+
+
 Coleção de skills para agentes de IA que trabalham com Blender e Unreal Engine.
 
 ## Skills disponíveis
@@ -13,7 +16,7 @@ São documentos de instrução reutilizáveis, não plugins da Unreal, add-ons d
 
 ## Instalação
 
-Depois que o repositório estiver publicado, com Node.js/npm disponíveis:
+Com Node.js/npm disponíveis:
 
 ```sh
 npx skills add vitorjogos972-ctrl/unreal-game-development-skills
@@ -35,7 +38,7 @@ Também é possível copiar a pasta completa de uma skill para a pasta de skills
 
 ## Limitações e compatibilidade
 
-A estrutura segue o [padrão Agent Skills](https://agentskills.io/specification). A edição pública ainda não foi testada com o instalador, no Claude Code, no Codex, no Blender ou na Unreal. As APIs variam por versão. As lições técnicas descrevem observações de um piloto anterior, não garantias de resultado.
+A estrutura segue o [padrão Agent Skills](https://agentskills.io/specification). As duas skills foram reconhecidas e instaladas localmente no Windows com Skills CLI v1.9.1, conforme informado pelo mantenedor. A ativação e a execução prática da edição pública no Claude Code, Codex, Blender e Unreal ainda não foram validadas. As APIs variam por versão. As lições técnicas descrevem observações de um piloto anterior, não garantias de resultado.
 
 Ferramentas e skills externas são opcionais e não estão incluídas. Veja [THIRD_PARTY.md](THIRD_PARTY.md).
 
