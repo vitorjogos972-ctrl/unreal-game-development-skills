@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.pfx
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+*.blend1
+*.log
+node_modules/
+Saved/
+Intermediate/
+DerivedDataCache/
+Binaries/
